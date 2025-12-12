@@ -1,0 +1,907 @@
+/* variável de cor rosa */
+:root{
+    --pink: #e84393;
+}
+/* permite padronizar os elementos de todo o texto de uma vez só */
+*{
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none; border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+    transition: .5s;
+}
+
+body {
+    font-family: sans-serif; 
+    margin: 0; 
+    padding: 0; 
+}
+
+/*cabeçalho inicio*/
+
+header{
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background:#fff;
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000; /*determina a ordem de empilhamento dos elementos*/
+    box-shadow: 0rem 1rem rgba(0,0,0,1);
+}
+
+header .navbar a{
+    font-size: 2rem;
+    padding: 0 1.5rem;
+    color: #4b4b4b;
+}
+
+header .navbar a:hover{
+    color: var(--pink);
+}
+
+header .icons a{
+    font-size: 2.5rem;
+    color:#333;
+    margin-left: 1.5rem;
+}
+
+header .icons a:hover{
+    color:var(--pink);
+}
+
+/* configuração do menu de hambúrguer */
+header #toggler{
+    display: none;
+}
+
+/* ícone de menu de hambúrguer */
+header .fa-bars{
+    font-size: 3rem;
+    color: #333;
+    border-radius: .5rem;
+    padding: .5rem 1.5rem;
+    cursor: pointer;
+    border: .1rem solid rgba(0,0,0,.3);
+    display: none;
+}
+
+/*javascript*/
+
+/*configurações do trilho*/
+
+header .trilho{
+    width: 80px;
+    height: 31px;
+    background-color: #d2d2d2;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+header .trilho.dark{
+    background-color: #454545;
+}
+
+/*configurações da bolinha*/
+
+header .trilho .indicador{
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    border-radius: 50%;
+    transform: scale(.9);
+    position: absolute;
+    left: 0;
+    transition: .5s;
+}
+
+header .trilho.dark .indicador{
+    left: 50px;
+    background-color: #000;
+}
+
+/*muda o fundo*/
+
+html.dark{
+    background-color: #717171;
+}
+
+header.dark{
+    background-color: #717171;
+}
+
+/*cabeçalho fim*/
+
+/*home inicio*/
+
+.home{
+    display: flex;
+    align-items: center;
+    height: 500px;
+    background: url(https://i.pinimg.com/736x/48/1d/cf/481dcf8b81ecb584e983e2a53aba9b22.jpg) no-repeat;
+    box-shadow: 0rem 0.5rem rgb(255, 180, 205);
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content{
+    max-width: 50rem;
+}
+
+.home .content h3{
+    font-size: 6rem;
+    color: #333;
+    padding: -1rem 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.home .content span{
+    font-size: 3.5rem;
+    color:var(--pink);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+}
+
+.home .content p{
+    font-size: 1.5rem;
+    color:#999;
+    padding: 2rem 0;
+    line-height: 1.5;
+}
+
+.minha-imagem {
+  position: relative; 
+  left: 300px; 
+  top: 60px; 
+  width: 330px; 
+  height: 330px; 
+  max-width: 100%;
+  border-radius: 2%;
+}
+
+.a .titulo span{
+    font-size: 3.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:var(--pink);
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.a .titulo p{
+    font-size: 1.5rem;
+    color:#999;
+    padding: 1rem 0;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.b .titulob span{
+    font-size: 3.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:var(--pink);
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.b .titulob p{
+    font-size: 1.5rem;
+    color:#999;
+    padding: 1rem 0;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.b .titulob a{
+    color: #999;
+    font-size: 1.3rem;
+}
+
+.c .tituloc span{
+    font-size: 3.5rem;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:var(--pink);
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+section{
+    padding: 2rem 9%;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: #333;
+    color: #fff;
+    padding: .9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+}
+
+.btn:hover{
+    background:var(--pink);
+}
+   
+/* caixinhas de cursos */
+
+main { 
+    display: flex; 
+    flex-wrap: wrap; /* quebra os itens em várias linhas */
+    justify-content: center; 
+    padding: 20px;
+}
+.profissionais { 
+    border: 2px solid var(--pink); 
+    margin: 10px; 
+    padding: 20px;
+    text-align: center; 
+    width: 300px;
+    transform: scale(1.05);
+    box-shadow: 0 0 5px var(--pink);
+}
+
+.profissionais img{ 
+    border: 2px solid #d6d6d6; 
+    max-width: 100%; 
+    height: auto; 
+}
+
+/* define a espessura do texto */
+.preco { 
+    font-weight: bold;
+}
+.button {  
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: #333;
+    color: #fff;
+    padding: .9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+}
+
+.button:hover{
+    background:var(--pink);
+}
+
+/* parte do rodapé */
+footer {
+	background-color: #951352;;
+	color: #fff;
+	padding: 20px;
+    text-align: left;
+    display: flex;
+    width: 1600px;
+}
+
+   /*home fim*/
+
+   /*about inicio*/
+
+.about{
+    display: flex;
+    align-items: center;
+    height: 400px;
+    background: url(https://i.pinimg.com/736x/48/1d/cf/481dcf8b81ecb584e983e2a53aba9b22.jpg) no-repeat;
+    background-size: cover;
+    box-shadow: 0rem 0.5rem rgb(255, 180, 205);
+    background-position: center;
+}
+.about .content1 h3{
+    font-size: 6rem;
+    color: #333;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.about .content1 span{
+    font-size: 3.0rem;
+    color:#951352;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+.about .content1{
+    max-width: 50rem;
+}
+.texto .p p{
+    font-size: 3.5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:var(--pink);
+    padding: 1rem 0;
+    line-height: 1.5; 
+}
+
+/*Caixa de texto de Eloany*/
+
+.l {
+	background-color: #951352;
+	color: #fff;
+	padding: 10px;
+    text-align: left;
+	margin-top: 50px;
+    margin-left: auto;
+    display: flex;
+    width: 82%;
+    max-width: 82%;
+    height: 10%;
+    max-height: 10%;
+    margin-left: 135px;
+    margin-right: 135px;
+    border-radius: 30px;
+    position:relative;
+}
+.l .formacao span{
+    font-size: 4rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:#ffffff;
+    padding: 1rem 0;
+    padding-left: 410px;
+    line-height: 1.5;
+    text-align: top;
+    
+}
+.l .formacao a{
+    color: #ffffff;
+}
+.l .formacao ul{
+    padding: 0%;
+    padding-left: 440px;
+    font-size: 1.8rem;
+    line-height: 5;
+}
+.l .formacao li{
+    line-height: 1.8;
+    padding: 0%;
+    text-transform: none;
+    text-align: justify;
+    padding-right: 10%;
+}
+.l img { 
+   margin-right: 100%;
+    padding: 0%;
+    margin-left: 3%;
+    margin-top: -22rem;
+}
+
+/*Caixa de texto de Lara*/
+
+.r {
+	background-color: #951352;
+	color: #fff;
+	padding: 10px;
+    text-align: left;
+	margin-top: 50px;
+    margin-left: auto;
+    display: flex;
+    width: 82%;
+    max-width: 82%;
+    height: 10%;
+    max-height: 10%;
+    margin-left: 135px;
+    margin-right: 135px;
+    border-radius: 30px;
+    position:relative;
+}
+.r .formacaob span{
+    font-size: 4rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:#ffffff;
+    padding: 1rem 0;
+    padding-left: 410px;
+    line-height: 1.5;
+    text-align: top;
+   
+}
+.r .formacaob a{
+    color: #ffffff;
+}
+.r .formacaob ul{
+    padding: 0%;
+    padding-left: 440px;
+    font-size: 1.8rem;
+    line-height: 5;
+}
+.r .formacaob li{
+    line-height: 1.8;
+    padding: 0%;
+    text-transform: none;
+    text-align: justify;
+    padding-right: 10%;
+}
+.r img { 
+    margin-right: 100%;
+    padding: 0%;
+    margin-left: 3%;
+    margin-top: -21.8rem;
+}
+
+/*História da parceria*/
+
+.h .juntas span{
+    font-size: 3.5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:var(--pink);
+    padding: 1rem 0;
+    line-height: 1.5; 
+}
+.h .juntas p{
+    font-size: 1.5rem;
+    color: #999;
+    line-height: 1.5;
+    padding: 1rem 0;
+    padding-right: 50%;
+    text-align: justify;
+}
+.h .juntas img{
+    position: relative; 
+    left: 680px; 
+    top: 1px; 
+    border: 4px solid;
+    border-color: #951352;
+    border-radius: 2%;
+    margin-top: -45rem;
+}
+
+/*about fim*/
+
+/*projects inicio*/
+
+.projects{
+    display: flex;
+    align-items: center;
+    height: 500px;
+    background: url(https://i.pinimg.com/736x/48/1d/cf/481dcf8b81ecb584e983e2a53aba9b22.jpg) no-repeat;
+    background-size: cover;
+    box-shadow: 0rem 0.5rem rgb(255, 180, 205);
+    background-position: center;
+}
+
+.projects .content2 h3{
+    font-size: 6rem;
+    color: #333;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.projects .content2 span{
+    font-size: 3.0rem;
+    color:#951352;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.projects .content2{
+    max-width: 50rem;
+}
+
+.projects .content2 p{
+    font-size: 1.5rem;
+    color:#999;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+/*Bloco das marcas inicio*/
+
+.marcas .fenty span{
+    font-size: 3.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #951352;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.marcas .fenty img {
+  position: relative;
+  left: 3px; 
+  top: 20px;
+  width: 380px; 
+  height: 350px; 
+  border: 5px solid;
+  border-color: palevioletred;
+  border-radius: 5px;
+  margin-top: -8%;
+}
+
+.marcas .fenty p{
+    font-size: 1.5rem;
+    color: #999;
+    line-height: 1.5;
+    padding: 1rem 0;
+    margin-left: 400px;
+    text-align: justify;
+}
+
+.marcas1 .rhode span{
+    font-size: 3.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:#951352;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.marcas1 .rhode img {
+    position: relative; 
+    left: 3px; 
+    top: 20px; 
+    width: 380px; 
+    height: 350px; 
+    border: 5px solid;
+    border-color: palevioletred;
+    border-radius: 5px;
+    margin-top: -8%;
+}
+
+.marcas1 .rhode p{
+    font-size: 1.5rem;
+    color: #999;
+    line-height: 1.5;
+    padding: 1rem 0;
+    margin-left: 400px;
+    text-align: justify;
+}
+
+.marcas2 .fran span{
+    font-size: 3.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:#951352;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.marcas2 .fran img {
+    position: relative;
+    left: 3px; 
+    top: 20px; 
+    width: 380px; 
+    height: 350px; 
+    border: 5px solid;
+    border-color: palevioletred;
+    border-radius: 5px;
+    margin-top: -12%;
+}
+
+.marcas2 .fran p{
+    font-size: 1.5rem;
+    color: #999;
+    line-height: 1.5;
+    padding: 1rem 0;
+    margin-left: 400px;
+    text-align: justify;
+}
+
+.marcas3 .mari span{
+    font-size: 3.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:#951352;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.marcas3 .mari img {
+    position: relative;
+    left: 3px; 
+    top: 20px; 
+    width: 380px;
+    height: 350px; 
+    border: 5px solid;
+    border-color: palevioletred;
+    border-radius: 5px;
+    margin-top: -12%;
+}
+
+.marcas3 .mari p{
+    font-size: 1.5rem;
+    color: #999;
+    line-height: 1.5;
+    padding: 1rem 0;
+    margin-left: 400px;
+    text-align: justify;
+}
+
+/*Bloco das marcas fim*/
+
+/*projects fim*/
+
+/*contact inicio*/
+
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 900px;
+    background: url(https://i.pinimg.com/736x/b8/8d/67/b88d6779ea09e4f241b932cfd1e7989d.jpg) no-repeat;
+    background-size: cover;
+    padding-right: 25%;
+    background-position: center;
+}
+
+.contact .content3 h2{
+    font-size: 30px;
+    line-height: 1.5;
+    color: #333;
+    text-align: left;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.contact .content3 form{
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0 auto;
+    align-items: center;
+    padding: 20px;
+    width: 200%;
+    border: 4px solid palevioletred;
+  }
+  
+label {
+    margin-bottom: 10px;
+    font-size: 15px;
+    font-style: oblique;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  }
+
+span label {
+    display: inline-flex;
+  }
+
+  /* muda a cor da opção de marcar do sexo */
+.radio {
+    accent-color: var(--pink);
+  }
+
+label, input{
+    width: 10%;
+  }
+
+input, textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+  }
+
+button {
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: #333;
+    color: #fff;
+    padding: .9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+  }
+  
+button:hover {
+    background-color: var(--pink);
+  }
+  
+  /*contact fim*/
+
+
+/* responsividade */
+
+@media (max-width:768px){ /*  adapta a dispositivos menores */
+
+    html{
+        font-size: 50%;
+    }
+
+    header{
+        padding: 2rem;
+    }
+
+    section{
+        padding: 2rem;
+    }
+    
+    .home{
+        background-position:left;
+    }
+    header .fa-bars{
+        display: block; /* faz o menu de hambúrguer aparecer na tela */
+    }
+
+    .home .content h3{
+        font-size: 5rem;
+    }
+
+    .home .content span{
+        font-size: 2.5rem;
+    }
+    .home .content p{
+        text-align: justify;
+        
+    }
+
+    .contact .content3{
+        background-position:left;
+    }
+
+    .home .minha-imagem{
+        height: 280px;
+        width: 300px;
+        margin-right: 300px;
+    }
+
+
+    header .navbar{
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        background:#eee;
+        border-top: .1rem solid rgba(0,0,0,.1);
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); /* esconde o menu */
+    }
+    
+    /* quando o checkbox é marcado o clip-path muda e o menu aparece */
+
+    header #toggler:checked ~ .navbar{
+        clip-path:polygon(0 0, 100% 0, 100% 100%, 0% 100%) ;
+    }
+    
+    header .navbar a{
+        margin: 1.5rem;
+        padding: 1.5rem;
+        background: #fff;
+        border: .1rem solid rgba(0,0,0,.1);
+        display: block; /* mostra os links como blocos empilhados */
+    }
+
+    .about {
+            flex-direction: column;
+            height: 20px;
+            padding: 120px;
+            text-align: center;
+     }
+    
+    .about .content1 h3 {
+            font-size: 5rem;
+            text-align: center;
+    }
+    
+    .about .content1 span {
+            font-size: 1.8rem;
+    }
+    
+    .texto .p p {
+            font-size: 2.8rem;
+            margin-left: 15px;
+            text-align: left;
+     }
+    
+    .l, .r {
+            flex-direction: column;
+            width: 90%;
+            margin: 20px auto;
+            height: auto;
+            padding: 20px;
+    }
+    
+    .l .formacao span,
+        .r .formacaob span {
+            padding-left: 0;
+            font-size: 2.5rem;
+            text-align: center;
+    }
+    
+    .l .formacao ul,
+    .r .formacaob ul {
+            padding-left: 8px;
+            font-size: 1.5rem;
+    }
+    
+    .l .formacao li,
+        .r .formacaob li {
+            padding-right: 0;
+            text-align: left;
+     }
+    
+    .l img,
+    .r img {
+            margin: 20px auto 0;
+            display: block;
+            margin-top: 20px;
+            max-width: 100%;
+            height: auto;
+    }
+    
+    .h .juntas {
+            text-align: center;
+            padding: 20px;
+    }
+    
+    .h .juntas span {
+            font-size: 2.8rem;
+    }
+    
+    .h .juntas p {
+            font-size: 1.3rem;
+            padding: 1rem;
+            padding-right: 0;
+    }
+    
+    .h .juntas img {
+            position: static;
+            margin-top: 20px;
+            width: 100%;
+            height: auto;
+            border-width: 3px;
+    }
+
+    .projects {
+        flex-direction: column;
+        height: 2px;
+        padding: 180px;
+        text-align: center;
+    }
+
+    .projects .content2 h3 {
+        font-size: 5rem;
+        text-align: center;
+    }
+
+    .projects .content2 span {
+        font-size: 1.8rem;
+    }
+
+    .marcas .fenty span{
+        padding-left: 39%;
+    }
+
+    .marcas .fenty img{
+        margin-top: -19.5%;
+    }
+
+    .marcas1 .rhode span{
+        padding-left: 40.8%;
+    }
+
+    .marcas1 .rhode img{
+        margin-top: -19.5%;
+    }
+
+    .marcas2 .fran span{
+        padding-left: 32%;
+    }
+
+    .marcas2 .fran img{
+        margin-top: -32%;
+    }
+
+    .marcas3 .mari span{
+        padding-left: 34%;
+    }
+
+    .marcas3 .mari img{
+        margin-top: -32%;
+    }
+
+    .contact{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 900px;
+        padding-right: 36.9%;
+    }
+
+    .contact .content3 form{
+       align-items: center; 
+       justify-content: center;
+    }
+    
+    }
